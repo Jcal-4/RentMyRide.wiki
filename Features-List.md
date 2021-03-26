@@ -10,3 +10,9 @@
 ### Bonus/Future Features
 * Messaging between users
 * Ability for user to post your own cars up for rent
+
+***
+# Mockups
+***
+# Navigation Bar
+*NavBar (logged in)
