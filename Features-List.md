@@ -15,11 +15,13 @@
 ## Navigation Bar
 * NavBar (logged in)
   * logo
-  * search bar
   * profile button
   * log out button
 * NavBar (logged out)
   * logo
-  * search bar
   * sign in button
   * sign up button
+## Home Page
+* Features a search bar to find cars for rent by location
+* Includes a banner right under the navigation bar with an inspiring quote
+* Shows a limited amount of cars available for renting nearby
