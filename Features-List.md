@@ -14,5 +14,5 @@
 ***
 # Mockups
 ***
-# Navigation Bar
+### Navigation Bar
 *NavBar (logged in)
