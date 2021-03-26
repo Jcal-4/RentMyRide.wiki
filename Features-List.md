@@ -13,7 +13,6 @@
 
 ***
 # Mockups
-***
 ## Navigation Bar
 * NavBar (logged in)
   * logo
