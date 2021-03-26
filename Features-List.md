@@ -1,6 +1,6 @@
 # Features:
 
-***
+
 ## MVP Features
 
 * Users are able to find cars to rent
