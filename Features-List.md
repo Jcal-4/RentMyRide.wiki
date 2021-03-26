@@ -15,11 +15,11 @@
 ## Navigation Bar
 * NavBar (logged in)
   * logo
-  * search ba
+  * search bar
   * profile button
   * log out button
-* NavBar (logged in)
+* NavBar (logged out)
   * logo
-  * search ba
-  * profile button
-  * log out button
+  * search bar
+  * sign in button
+  * sign up button
