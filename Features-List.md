@@ -16,4 +16,12 @@
 ***
 ### Navigation Bar
 * NavBar (logged in)
-  * test
+  * logo
+  * search ba
+  * profile button
+  * log out button
+* NavBar (logged in)
+  * logo
+  * search ba
+  * profile button
+  * log out button
