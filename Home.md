@@ -1,4 +1,4 @@
-*Welcome to the RentMyRide wiki!
+# Welcome to the RentMyRide wiki!
 
 ### Description
 
