@@ -1,1 +1,1 @@
-Content Pending
+![](https://github.com/JairoCal/RentMyRide/blob/main/wiki_images/schema.PNG)Content Pending
