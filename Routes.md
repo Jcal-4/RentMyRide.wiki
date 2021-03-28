@@ -4,8 +4,6 @@
 * Car '/cars/:carId'
 * UserProfile '/users/:userId
 
-
-
 ***
 # API Routes
 ### Users
