@@ -15,13 +15,16 @@
 * GET 'api/session'
 
 ### Booking
-* POST 'api/booking'
-* DELETE 'api/booking'
+* POST 'api/car/:carId/booking'
+* DELETE 'api/booking/:bookingId'
 
 ### Review
-* POST 'api/review'
-* PUT 'api/review'
-* DELETE 'api/review'
+* POST 'api/car/:id/review'
+* PUT 'api/review/:id'
+* DELETE 'api/review/:id'
 
 ### Car- Able to grab all our cars for rent to render them to the page
-* GET 'api/cars'
+* GET 'api/car'
+
+# BONUS
+* PUT '/api/booking/:bookingId
