@@ -6,10 +6,10 @@
 
 ***
 # API Routes
-### Users
+### Users- Create a new user
 * POST  '/api/users'
 
-### Session
+### Session- Edit our current session user
 * POST 'api/session'
 * DELETE 'api/session'
 * GET 'api/session'
