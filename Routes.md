@@ -8,3 +8,10 @@
 
 ***
 # API Routes
+### Users
+* POST  '/api/users'
+
+### Session
+* POST 'api/session'
+* DELETE 'api/session'
+* GET 'api/session'
