@@ -3,6 +3,7 @@
 * Signup '/signup'
 * Car '/cars/:carId'
 * UserProfile '/users/:userId
+* UserBookings ' /users/:userId/bookings
 
 ***
 # API Routes
